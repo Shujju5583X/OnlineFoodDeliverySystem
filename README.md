@@ -186,7 +186,9 @@ Extended architecture notes and UML diagrams are in:
 
 ## 👤 Author
 
-**Shujatullah** — built as a Java OOP & JDBC learning project.
+- **Shujatullah**
+- **Mitikiri Karthik**
+- **Md Azhar**
 
 ---
 
